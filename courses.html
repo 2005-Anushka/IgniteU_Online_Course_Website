@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Courses | IgniteU</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      background-color:white;
+      color: #333;
+    }
+
+    header {
+      background-color:red;
+      color:white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 2rem;
+    }
+
+    header p {
+      font-size: 1.5rem;
+    }
+
+    .courses-container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .course-card {
+      background-color:wheat;
+      border-radius: 10px;
+      color: midnightblue;
+      padding: 20px;
+      transition: transform 0.2s;
+    }
+
+    .course-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .course-title {
+      font-size: 2rem;
+      color:red;
+      margin-bottom: 1.4rem;
+    }
+
+    .course-description {
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .course-fee {
+      font-weight: bold;
+      font-size: 1.4rem;
+      color:midnightblue;
+    }
+
+    footer {
+      color:midnightblue;
+      text-align: center;
+      margin-top: 5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Explore Our Online Courses</h1>
+    <p>Learn from the best. Anytime. Anywhere.</p>
+  </header>
+
+  <section class="courses-container">
+    <div class="course-card">
+      <h2 class="course-title">Web Development Bootcamp</h2>
+      <p class="course-description">Learn HTML, CSS, JavaScript, and more. Perfect for beginners.</p>
+      <p class="course-fee">Fee: Rs.250</p>
+    </div>
+
+    <div class="course-card">
+      <h2 class="course-title">Data Science & Python</h2>
+      <p class="course-description">Master data analysis, visualization, and machine learning with Python.</p>
+      <p class="course-fee">Fee: Rs.450</p>
+    </div>
+
+    <div class="course-card">
+      <h2 class="course-title">UI/UX Design Fundamentals</h2>
+      <p class="course-description">Design beautiful, user-friendly interfaces with Figma and Adobe XD.</p>
+      <p class="course-fee">Fee: Rs.200</p>
+    </div>
+
+    <div class="course-card">
+      <h2 class="course-title">Digital Marketing Pro</h2>
+      <p class="course-description">SEO, social media, ads & more. Build your brand online.</p>
+      <p class="course-fee">Fee: Rs.300</p>
+    </div>
+
+    <div class="course-card">
+      <h2 class="course-title">Java Programming Masterclass</h2>
+      <p class="course-description">Build robust applications and gain deep Java knowledge.</p>
+      <p class="course-fee">Fee: Rs.350</p>
+    </div>
+
+    <div class="course-card">
+      <h2 class="course-title">Cloud Computing with AWS</h2>
+      <p class="course-description">Get hands-on experience with AWS services and architecture.</p>
+      <p class="course-fee">Fee: Rs.400</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 IgniteU. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
